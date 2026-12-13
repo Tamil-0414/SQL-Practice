@@ -1,0 +1,3 @@
+-- Q1. Find employees earning more than the overall average salary.
+-- Q2. Find employees earning the highest salary.
+-- Q3. Find employees who work in the department located in Coimbatore.

@@ -1,0 +1,5 @@
+-- Q1. Display all columns for every employee.
+-- Q2. Display only employee_name and city.
+-- Q3. Find employees whose salary is greater than 40000.
+-- Q4. Find employees aged 24 or below.
+-- Q5. Find employees who live in Chennai.

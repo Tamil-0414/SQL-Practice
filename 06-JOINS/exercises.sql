@@ -1,0 +1,3 @@
+-- Q1. Display each employee name with their department name (matching departments only).
+-- Q2. Display all employees, including those without a department, with department names when available.
+-- Q3. Display department names and employee names for Engineering.

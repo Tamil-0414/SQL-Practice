@@ -1,0 +1,4 @@
+-- Q1. Count employees in each city.
+-- Q2. Find the average salary in each department_id.
+-- Q3. Show cities with more than one employee.
+-- Q4. Find departments whose average salary is greater than 35000.

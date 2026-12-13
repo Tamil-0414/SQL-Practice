@@ -1,0 +1,3 @@
+-- Q1. Insert a new employee with ID 111, name 'Kavin', age 22, salary 29000, department 1, city 'Chennai'.
+-- Q2. Increase Kavin's salary to 31000.
+-- Q3. Delete Kavin's row after checking it with SELECT.

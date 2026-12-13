@@ -1,0 +1,5 @@
+-- Q1. Count all employees.
+-- Q2. Find the total salary of all employees.
+-- Q3. Find the average salary.
+-- Q4. Find the minimum and maximum salary.
+-- Q5. Count employees who live in Chennai.

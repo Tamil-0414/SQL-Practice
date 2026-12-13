@@ -1,0 +1,4 @@
+-- Q1. Identify the primary key in employees.
+-- Q2. Identify the foreign key in employees.
+-- Q3. Which columns have NOT NULL constraints?
+-- Q4. Write a CREATE TABLE statement for a courses table with course_id as PRIMARY KEY and course_name as NOT NULL.

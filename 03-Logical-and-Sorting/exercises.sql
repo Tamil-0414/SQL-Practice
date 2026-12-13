@@ -1,0 +1,6 @@
+-- Q1. Find employees in Chennai whose salary is above 30000.
+-- Q2. Find employees in Chennai OR Bengaluru.
+-- Q3. Find employees NOT from Chennai.
+-- Q4. Display employees from highest salary to lowest.
+-- Q5. Display the unique cities in employees.
+-- Q6. Display the three highest-paid employees.

@@ -1,0 +1,3 @@
+SELECT e.employee_name, d.department_name FROM employees e INNER JOIN departments d ON e.department_id = d.department_id;
+SELECT e.employee_name, d.department_name FROM employees e LEFT JOIN departments d ON e.department_id = d.department_id;
+SELECT d.department_name, e.employee_name FROM employees e INNER JOIN departments d ON e.department_id = d.department_id WHERE d.department_name = 'Engineering';
